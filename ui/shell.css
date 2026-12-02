@@ -1,0 +1,6 @@
+html, body { height: 100%; }
+body { display: flex; flex-direction: column; }
+.top { padding: 8px 16px; border-bottom: 1px solid var(--y-line); flex-wrap: wrap; }
+#main { flex: 1; min-height: 0; padding: 16px; overflow: auto; }
+#main > .fill { height: 100%; }
+#toast:not(:empty) { position: fixed; right: 16px; bottom: 16px; }

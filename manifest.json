@@ -1,0 +1,25 @@
+{
+  "app": "romashka",
+  "name": "Ромашка",
+  "version": "1.0.0",
+  "core": "0.12.0",
+  "description": "Шаблон интерфейса «Ромашка» для «Ядра» (06-ui-shell.md): меню из приложений установки, экраны приложений во вложенных рамках, свой кит — розовый акцент, кнопки со скруглением 3 px, светлая и тёмная тема.",
+  "shell": {
+    "entry": "index.html",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "kit": {
+      "version": 1,
+      "tokens": "kit/tokens.css",
+      "components": "kit/kit.css"
+    },
+    "brand": {
+      "name": "Ромашка",
+      "logo": "brand/logo.svg",
+      "accent": "#c2185b",
+      "background": "#fdf2f6"
+    }
+  }
+}

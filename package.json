@@ -1,0 +1,13 @@
+{
+  "name": "yadro-ui-template-romashka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Шаблон интерфейса «Ромашка» для «Ядра»",
+  "type": "module",
+  "scripts": {
+    "pack": "yadro-pack . --out dist"
+  },
+  "devDependencies": {
+    "@yadro/sdk": "https://github.com/PluusOdin/yadro_sdk/archive/refs/tags/v0.12.0.tar.gz"
+  }
+}

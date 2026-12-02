@@ -1,0 +1,2 @@
+:root { --y-accent: #c2185b; --y-accent-soft: #fde4ee; }
+:root[data-theme="dark"] { --y-accent: #f06292; }
